@@ -1,0 +1,83 @@
+/* ||RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ||VARIABLES */
+:root {
+    /*FONT*/
+    --FF: sans-serif;
+    --FS: clamp(1.75rem, 3vh, 2.25rem);
+    --FS-XL: 3rem;
+    /* COLOR */
+    --ALT-BGCOLOR: #1e293b;
+    --RADIAL-COLOR: whitesmoke;
+    --LIGHT-COLOR: whitesmoke;
+    --DARK-COLOR: #000;
+
+    /*SQUARE*/
+    --SQUARE-BGCOLOR: papayawhip;
+    --SUQARE-SIZE: max(150px, 20vw);
+
+    /*GENERAL*/
+    --PADDING: 0.5em;
+    --SHADOWS: 0 6px 5px -5px var(--DARK-COLOR);
+    --BORDER: 2px solid var(--DARK-COLOR);
+}
+/* || GENERAL STYLES */
+body {
+    font: var(--FS) var(--FF);
+    min-height: 100vh;
+    background-color: #475569;
+    display: flex;
+    flex-direction: column;
+}
+
+header, 
+nav,
+footer {
+    display: grid;
+    place-content: center;
+    text-align: center;
+    grid-template-columns: 100%;
+}
+
+header, footer {
+    position: sticky;
+    background-color: var(--ALT-BGCOLOR);
+    color: var(--LIGHT-COLOR);
+}
+
+header {
+    top: 0;
+}
+
+nav {
+    background-color: var(--LIGHT-COLOR);
+    color: var(--DARK-COLOR);
+    border-bottom: var(--BORDER);
+    box-shadow: var(--SHADOWS);
+}
+
+footer {
+    bottom: 0;
+}
+
+a:any-link {
+    color: firebrick;
+}
+
+a:hover,
+a:focus {
+    filter: brightness(150%);
+    color: black;
+    /* filter: hue-rotate(180deg); */
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 1fr 3fr 1fr;
+    gap: 1.5rem;
+}
